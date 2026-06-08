@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Premium 3D Portfolio showcasing creative web development and frontend engineering.">
+    <title>Creative Developer & Frontend Engineer | 3D Portfolio</title>
+
+    <!-- Locomotive Scroll CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Premium Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-counter">0%</div>
+            <div class="preloader-bar-wrap">
+                <div class="preloader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Three.js Background Canvas -->
+    <canvas class="webgl"></canvas>
+
+    <!-- Locomotive Scroll Container -->
+    <main class="scroll-container" data-scroll-container>
+
+        <!-- Hero Section -->
+        <section class="hero" data-scroll-section>
+            <div class="hero-content" data-scroll data-scroll-speed="2">
+                <h1 class="glitch-text">Creative Developer <br>& Frontend Engineer</h1>
+                <p class="subtitle">Architecting immersive, high-performance web experiences.</p>
+                <div class="cta-container">
+                    <div class="magnetic-wrap" data-magnetic>
+                        <a href="#projects" class="btn btn-primary" data-scroll-to>Explore Work</a>
+                    </div>
+                    <div class="magnetic-wrap" data-magnetic>
+                        <a href="#contact" class="btn btn-secondary" data-scroll-to>Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about" data-scroll-section>
+            <div class="container">
+                <h2 class="section-title" data-scroll data-scroll-direction="horizontal" data-scroll-speed="1">About Me
+                </h2>
+                <div class="about-grid">
+                    <div class="about-text" data-scroll data-scroll-speed="1">
+                        <p>I merge deep technical expertise with a sharp creative vision to build premium,
+                            next-generation web applications.</p>
+                        <p>Specializing in interactive 3D graphics, buttery-smooth GSAP animations, and scalable React
+                            architectures, my goal is to push the boundaries of what's possible on the web while
+                            ensuring pixel-perfect UI/UX and ultimate performance optimization.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item" data-scroll data-scroll-speed="1.5">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item" data-scroll data-scroll-speed="1.2">
+                            <span class="stat-num">40+</span>
+                            <span class="stat-label">Projects Delivered</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <!-- <section id="skills" class="skills" data-scroll-section>
+            <div class="container">
+                <h2 class="section-title" data-scroll data-scroll-direction="horizontal" data-scroll-speed="-1">Tech Stack</h2>
+                <div class="skills-grid">
+                    <div class="skill-item" data-scroll data-scroll-class="appear">HTML5</div>
+                    <div class="skill-item" data-scroll data-scroll-class="appear">CSS3</div>
+                    <div class="skill-item" data-scroll data-scroll-class="appear">JavaScript (ES6+)</div>
+                    <div class="skill-item" data-scroll data-scroll-class="appear">React</div>
+                    <div class="skill-item" data-scroll data-scroll-class="appear">GSAP</div>
+                    <div class="skill-item" data-scroll data-scroll-class="appear">Three.js</div>
+                    <div class="skill-item" data-scroll data-scroll-class="appear">Git</div>
+                    <div class="skill-item" data-scroll data-scroll-class="appear">Responsive Design</div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Advanced Tech Stack Section -->
+        <section id="premium-tech-stack" class="premium-tech-stack" data-scroll-section>
+            <div class="container">
+                <h2 class="section-title" data-scroll data-scroll-direction="horizontal" data-scroll-speed="1">Tech
+                    Stack</h2>
+                <p class="section-subtitle" data-scroll data-scroll-speed="1.2">Technologies and tools I use to build
+                    modern, responsive, and interactive web experiences.</p>
+                <p class="section-desc" data-scroll data-scroll-speed="1.5">I specialize in frontend development,
+                    creating visually engaging and performance-optimized web applications using modern technologies. My
+                    focus is on crafting seamless user experiences, interactive animations, and scalable web solutions.
+                </p>
+
+                <div class="tech-category" data-scroll>
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="tech-cards-grid">
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">🌐</div>
+                            <div class="tech-info">
+                                <h4>HTML5</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">🎨</div>
+                            <div class="tech-info">
+                                <h4>CSS3</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">⚡</div>
+                            <div class="tech-info">
+                                <h4>JavaScript (ES6+)</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="92%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">⚛️</div>
+                            <div class="tech-info">
+                                <h4>React.js</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">🌊</div>
+                            <div class="tech-info">
+                                <h4>Tailwind CSS</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">✨</div>
+                            <div class="tech-info">
+                                <h4>GSAP</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">🧊</div>
+                            <div class="tech-info">
+                                <h4>Three.js</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category" data-scroll>
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="tech-cards-grid">
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">🌿</div>
+                            <div class="tech-info">
+                                <h4>Git</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">🐙</div>
+                            <div class="tech-info">
+                                <h4>GitHub</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">💻</div>
+                            <div class="tech-info">
+                                <h4>VS Code</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="98%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-card glassmorphism">
+                            <div class="tech-icon">🖌️</div>
+                            <div class="tech-info">
+                                <h4>Figma</h4>
+                                <div class="proficiency-track">
+                                    <div class="proficiency-fill" data-target="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience / Achievements Section -->
+        <section id="experience" class="experience" data-scroll-section>
+            <div class="container">
+                <h2 class="section-title" data-scroll data-scroll-direction="horizontal" data-scroll-speed="1">
+                    Experience</h2>
+
+                <div class="timeline">
+                    <div class="timeline-item" data-scroll data-scroll-speed="1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glassmorphism">
+                            <h3>Senior Frontend Engineer</h3>
+                            <h4>Tech Innovations Inc. | 2023 - Present</h4>
+                            <p>Leading the frontend architecture for flagship AI-driven platforms. Spearheaded the
+                                integration of WebGL visualizers and reduced application load times by 40%.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-scroll data-scroll-speed="1.2">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glassmorphism">
+                            <h3>Creative Developer</h3>
+                            <h4>Studio Digital | 2020 - 2023</h4>
+                            <p>Developed award-winning marketing websites featuring advanced GSAP scroll sequences,
+                                interactive 3D elements, and meticulous UI/UX execution.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-scroll data-scroll-speed="1.4">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glassmorphism">
+                            <h3>Frontend Web Developer</h3>
+                            <h4>Freelance | 2018 - 2020</h4>
+                            <p>Collaborated with multiple startups to build scalable React applications from the ground
+                                up, establishing robust component libraries and state management.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects" data-scroll-section>
+            <div class="container">
+                <h2 class="section-title" data-scroll data-scroll-direction="horizontal" data-scroll-speed="-1">Selected
+                    Works</h2>
+
+                <div class="project-list">
+                    <div class="project-card glassmorphism" data-scroll data-scroll-speed="1">
+                        <div class="project-info">
+                            <h3>AI Platform UI</h3>
+                            <p>Next.js, Three.js, GSAP</p>
+                        </div>
+                    </div>
+                    <div class="project-card glassmorphism" data-scroll data-scroll-speed="1.5">
+                        <div class="project-info">
+                            <h3>Fintech Dashboard</h3>
+                            <p>React, Tailwind, Framer Motion</p>
+                        </div>
+                    </div>
+                    <div class="project-card glassmorphism" data-scroll data-scroll-speed="2">
+                        <div class="project-info">
+                            <h3>E-Commerce 3D Configurator</h3>
+                            <p>Vue, WebGL, Node.js</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact" data-scroll-section>
+            <div class="container">
+                <h2 class="section-title" data-scroll data-scroll-speed="1">Let's Connect</h2>
+                <form class="contact-form glassmorphism" data-scroll data-scroll-speed="1.5">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <div class="magnetic-wrap w-full" data-magnetic>
+                        <button type="button" class="btn btn-primary w-full">Send Message</button>
+                    </div>
+                </form>
+
+                <div class="social-links" data-scroll data-scroll-speed="1">
+                    <div class="magnetic-wrap" data-magnetic><a href="#">GitHub</a></div>
+                    <div class="magnetic-wrap" data-magnetic><a href="#">Twitter</a></div>
+                    <div class="magnetic-wrap" data-magnetic><a href="#">LinkedIn</a></div>
+                    <div class="magnetic-wrap" data-magnetic><a href="#">Dribbble</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Spacer for smooth scrolling finish -->
+        <footer style="height: 10vh;" data-scroll-section></footer>
+
+    </main>
+
+    <!-- Core Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/webgl.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
